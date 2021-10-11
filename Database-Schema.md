@@ -1,1 +1,2 @@
-soon to be added
+# Database Schema
+![](https://imgur.com/a/bzXUGBf)
